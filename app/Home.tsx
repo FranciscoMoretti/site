@@ -1,5 +1,4 @@
 import Link from '@/components/Link'
-import projectsData from '@/data/projectsData'
 import siteMetadata from '@/data/siteMetadata'
 
 const profileLinks = [
@@ -37,35 +36,6 @@ function ProfileLinks() {
   )
 }
 
-function ProjectRow({
-  index,
-  title,
-  description,
-  href,
-}: {
-  index: number
-  title: string
-  description: string
-  href: string
-}) {
-  return (
-    <li className="group grid grid-cols-[2.75rem_1fr]">
-      <span
-        aria-hidden
-        className="pt-0.5 font-mono text-sm leading-7 text-muted-foreground/70 transition-colors duration-200 group-hover:text-[hsl(var(--highlight))]"
-      >
-        {String(index + 1).padStart(2, '0')}
-      </span>
-      <div>
-        <Link href={href} className="plain-link font-semibold">
-          {title}
-        </Link>
-        <p className="text-base leading-7 text-muted-foreground">{description}</p>
-      </div>
-    </li>
-  )
-}
-
 export function Home() {
   return (
     <main className="pb-20 pt-28 sm:pt-32">
@@ -87,8 +57,7 @@ export function Home() {
 
           <p>
             I created <TextLink href="https://chatjs.dev">ChatJS</TextLink>, an open-source toolkit
-            for building AI apps. You choose the interface, models, and tools. ChatJS generates a
-            working chat app with source code you own.
+            for building AI apps. Pick the interface, agent and tools you need, and own the code.
           </p>
 
           <p>
@@ -109,24 +78,7 @@ export function Home() {
           </p>
         </div>
 
-        <section className="reveal reveal-3 space-y-5">
-          <h2 className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-            Projects
-          </h2>
-          <ul className="space-y-4">
-            {projectsData.map((project, index) => (
-              <ProjectRow
-                key={project.title}
-                index={index}
-                title={project.title}
-                description={project.description}
-                href={project.href}
-              />
-            ))}
-          </ul>
-        </section>
-
-        <footer className="reveal reveal-4 border-t border-border/60 pt-6">
+        <footer className="reveal reveal-3 border-t border-border/60 pt-6">
           <ProfileLinks />
         </footer>
       </article>

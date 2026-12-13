@@ -168,10 +168,6 @@ input:-webkit-autofill:focus {
     .reveal-3 {
       animation-delay: 200ms;
     }
-
-    .reveal-4 {
-      animation-delay: 300ms;
-    }
   }
 
   @keyframes reveal {
