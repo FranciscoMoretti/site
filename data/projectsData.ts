@@ -7,13 +7,9 @@ interface Project {
 const projectsData: Project[] = [
   {
     title: 'ChatJS',
-    description: `An open-source foundation for building AI chat products with auth, models, streaming, tools, sharing, desktop support, and a CLI.`,
+    description:
+      'Give your agent tools like web search, image generation, and code execution. Each tool installs as editable source in your project.',
     href: 'https://chatjs.dev',
-  },
-  {
-    title: 'AI Registry',
-    description: `A model explorer for Vercel AI Gateway with provider, context window, pricing, and metadata comparisons.`,
-    href: 'https://airegistry.app',
   },
 ] as const
 

@@ -86,22 +86,26 @@ export function Home() {
           </p>
 
           <p>
-            My open-source work is mostly around the Vercel AI SDK ecosystem. I built{' '}
-            <TextLink href="https://chatjs.dev">ChatJS</TextLink> and{' '}
-            <TextLink href="https://airegistry.app">AI Registry</TextLink>, and have contributed to{' '}
+            I created <TextLink href="https://chatjs.dev">ChatJS</TextLink>, an open-source toolkit
+            for building AI apps. You choose the interface, models, and tools. ChatJS generates a
+            working chat app with source code you own.
+          </p>
+
+          <p>
+            I&apos;ve also contributed to the{' '}
             <TextLink href="https://github.com/vercel/ai">AI SDK</TextLink>,{' '}
             <TextLink href="https://github.com/vercel/streamdown">Streamdown</TextLink>,{' '}
             <TextLink href="https://github.com/vercel/ai-elements">AI Elements</TextLink>, and{' '}
             <TextLink href="https://github.com/midday-ai/ai-sdk-devtools">AI SDK Devtools</TextLink>
-            . That work was selected for{' '}
+            . My open-source work was selected for{' '}
             <TextLink href="https://rauchg-oss-grants.vercel.app/">
               Guillermo Rauch&apos;s OSS Grants
             </TextLink>
-            , and ChatJS, formerly Sparka, was selected for the{' '}
+            . ChatJS joined the{' '}
             <TextLink href="https://vercel.com/blog/vercel-open-source-program-fall-2025-cohort#sparka">
               Vercel Open Source Program
-            </TextLink>
-            .
+            </TextLink>{' '}
+            as Sparka.
           </p>
         </div>
 
