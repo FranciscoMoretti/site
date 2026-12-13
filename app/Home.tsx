@@ -76,35 +76,10 @@ export function Home() {
 
         <div className="reveal reveal-2 space-y-5 text-pretty">
           <p>
-            I&apos;m a Frontend Product Engineer specializing in building AI applications. I&apos;m
-            based in London and originally from Argentina.
+            I&apos;m a software engineer at <TextLink href="https://alaro.ai/">Alaro</TextLink>,
+            building AI for legal teams. I&apos;m originally from Argentina and based in London.
           </p>
-
-          <p>
-            I&apos;m currently building an AI law firm at{' '}
-            <TextLink href="https://alaro.ai/">Alaro</TextLink>. Previously, I worked at{' '}
-            <TextLink href="https://samaya.ai/">Samaya AI</TextLink>, building AI for financial
-            research.
-          </p>
-
-          <p>
-            My open-source work is mostly around the Vercel AI SDK ecosystem. I built{' '}
-            <TextLink href="https://chatjs.dev">ChatJS</TextLink> and{' '}
-            <TextLink href="https://airegistry.app">AI Registry</TextLink>, and have contributed to{' '}
-            <TextLink href="https://github.com/vercel/ai">AI SDK</TextLink>,{' '}
-            <TextLink href="https://github.com/vercel/streamdown">Streamdown</TextLink>,{' '}
-            <TextLink href="https://github.com/vercel/ai-elements">AI Elements</TextLink>, and{' '}
-            <TextLink href="https://github.com/midday-ai/ai-sdk-devtools">AI SDK Devtools</TextLink>
-            . That work was selected for{' '}
-            <TextLink href="https://rauchg-oss-grants.vercel.app/">
-              Guillermo Rauch&apos;s OSS Grants
-            </TextLink>
-            , and ChatJS, formerly Sparka, was selected for the{' '}
-            <TextLink href="https://vercel.com/blog/vercel-open-source-program-fall-2025-cohort#sparka">
-              Vercel Open Source Program
-            </TextLink>
-            .
-          </p>
+          <p>I like building things with AI and sharing them as open source.</p>
         </div>
 
         <section className="reveal reveal-3 space-y-5">

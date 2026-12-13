@@ -6,7 +6,7 @@ const personJsonLd = {
   '@type': 'Person',
   name: siteMetadata.author,
   url: siteMetadata.siteUrl,
-  jobTitle: 'Frontend Product Engineer',
+  jobTitle: 'Software Engineer',
   description: siteMetadata.description,
   sameAs: [siteMetadata.github, siteMetadata.linkedin, siteMetadata.x],
 }
